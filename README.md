@@ -1,4 +1,4 @@
-# Health services by neighbourhood, England and Scotland
+# Health services by neighbourhood, England, Scotland and Wales
 
 One file for each of the 153 English councils in the care tech evaluation kit. Each file lists GP surgeries, NHS hospitals and urgent care services by neighbourhood, and pharmacies on the NHS list.
 
@@ -7,3 +7,5 @@ Sources: Care Quality Commission, HSCA active locations, 1 December 2026. Contai
 Public register names only. No personal data.
 
 Scotland: Public Health Scotland open data (Dispenser Location Contact Details, GP Practices and List Sizes, Current NHS Hospitals in Scotland, Monthly Accident and Emergency Activity), Open Government Licence v3.0.
+
+Wales: NHS Wales Shared Services Partnership (Pharmacies in Wales, January 2026) and Welsh Government DataMapWales (GP surgeries main and branch sites, January 2025, Hospitals, March 2021), Open Government Licence v3.0.
