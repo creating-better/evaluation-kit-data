@@ -17,3 +17,5 @@ These files hold published statistics and boundaries only. They hold nothing abo
 The kit itself lives at creating-better.com.
 
 Wales: the same Office for National Statistics lookups, for the 22 Welsh councils, with the 2021 rural urban class of each neighbourhood.
+
+Scotland: Scottish Government, 2011 Data Zone Lookup (data zone to multi member electoral ward), for the 32 Scottish councils. Open Government Licence v3.0.
