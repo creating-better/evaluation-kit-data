@@ -15,3 +15,5 @@ Contains public sector information licensed under the Open Government Licence v3
 These files hold published statistics and boundaries only. They hold nothing about any person or any client, and no postcodes.
 
 The kit itself lives at creating-better.com.
+
+Wales: the same Office for National Statistics lookups, for the 22 Welsh councils, with the 2021 rural urban class of each neighbourhood.
